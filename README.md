@@ -1,4 +1,105 @@
-## Hi there 👋
+
+<h1 align="center">Hi 👋, I'm Brindha Narayanan</h1>
+
+<h3 align="center">Aspiring Software Developer | BE CSE Graduate 2026</h3>
+
+<p align="center">
+  Passionate about software development, web technologies and creating practical applications.
+</p>
+
+<p align="center">
+  📍 Coimbatore, Tamil Nadu, India
+</p>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 BE Computer Science and Engineering Graduate from SNS College of Engineering.
+- 💻 Interested in Software Development and Web Development.
+- 🌱 Currently improving my skills in Java, SQL and JavaScript.
+- 🚀 Enjoy building creative and user-friendly applications.
+- 🎯 Looking for opportunities as a Software Developer.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Java
+- JavaScript
+
+**Web Technologies**
+- HTML
+- CSS
+
+**Database**
+- SQL
+
+**Tools**
+- Git
+- GitHub
+
+---
+
+## 📂 My Projects
+
+### 1. Student Information Chatbot
+- Developed a demo chatbot to answer college-related student enquiries.
+- Designed to provide information such as department details, faculty information and college-related queries.
+- Technologies: HTML, CSS, JavaScript.
+
+### 2. Child Tracking System
+- Academic project focused on child tracking and monitoring.
+
+### 3. Blood Group Detector
+- Developed an academic project focused on blood group detection.
+
+### 4. Typing Trainer
+- A typing practice application designed to help users improve typing speed and accuracy.
+
+### 5. Arts with Hearts Club Organizer
+- Organized and coordinated college club activities during the Colours event.
+
+---
+
+## 🏆 Certifications
+
+- NPTEL – Java Programming (Elite, 60%)
+- Microsoft Azure AI Fundamentals – Score: 866
+
+---
+
+## 🎓 Education
+
+**BE – Computer Science and Engineering**
+
+SNS College of Engineering
+
+---
+
+## 🤝 Connect With Me
+
+<p>
+  <a href="https://github.com/brindha0517">
+    GitHub
+  </a>
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/">
+    LinkedIn
+  </a>
+</p>
+
+---
+
+<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
+
+<p align="center">
+  Always learning. Always building. Always growing.
+</p>
+
 
 <!--
 **brindha0517/brindha0517** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
