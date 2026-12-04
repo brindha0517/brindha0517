@@ -98,12 +98,15 @@ SNS College of Engineering
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=brindha0517&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brindha0517&layout=compact&theme=tokyonight" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=brindha0517&show_icons=true&theme=tokyonight" height="165" />
+  
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=brindha0517&layout=compact&theme=tokyonight" height="165" />
 </p>
+
 
 
 
